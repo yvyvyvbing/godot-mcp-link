@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "python",
+      "args": [
+        "C:/path/to/godot-mcp-link/bridge/godot_mcp_bridge.py",
+        "--port",
+        "9180"
+      ]
+    },
+    "godot-auto-launch": {
+      "command": "python",
+      "args": [
+        "C:/path/to/godot-mcp-link/bridge/godot_mcp_bridge.py",
+        "--port",
+        "9180",
+        "--auto-launch",
+        "--project",
+        "D:/MyGame",
+        "--godot",
+        "C:/Godot/Godot_v4.7.2-stable_win64.exe"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source": "https://docs.godotengine.org",
+  "branch": "stable",
+  "godot_version": "4.7",
+  "built_at": "2026-12-06",
+  "languages": {
+    "en": {
+      "docs": 1591,
+      "terms": 41508,
+      "bytes": 788249
+    },
+    "zh-cn": {
+      "docs": 1636,
+      "terms": 38945,
+      "bytes": 548624
+    }
+  }
+}

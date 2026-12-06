@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c7f5f8bguwccc"]
+
+[ext_resource type="Script" uid="uid://ceejbwkv1yont" path="res://scripts/main.gd" id="1_elqb8"]
+[ext_resource type="Script" uid="uid://do7q8f8fj53hm" path="res://scripts/target.gd" id="2_rvslj"]
+
+[node name="Main" type="Control" unique_id=559449167]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_elqb8")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1989552657]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.07058824, 0.07058824, 0.10980392, 1)
+
+[node name="Title" type="Label" parent="." unique_id=2096796815]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 26.0
+offset_right = 40.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0.9098039, 0.9411765, 1, 1)
+theme_override_font_sizes/font_size = 34
+text = "点击方块得分"
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=65086337]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 82.0
+offset_right = 40.0
+offset_bottom = 82.0
+theme_override_colors/font_color = Color(0.49411765, 0.8784314, 0.627451, 1)
+theme_override_font_sizes/font_size = 24
+text = "得分：0"
+
+[node name="Target" type="Button" parent="." unique_id=2002009392]
+layout_mode = 0
+offset_left = 435.0
+offset_top = 230.0
+offset_right = 525.0
+offset_bottom = 320.0
+focus_mode = 0
+flat = true
+script = ExtResource("2_rvslj")
+
+[node name="ResetButton" type="Button" parent="." unique_id=1546083345]
+layout_mode = 0
+offset_left = 790.0
+offset_top = 26.0
+offset_right = 920.0
+offset_bottom = 70.0
+focus_mode = 0
+text = "重置"
+
+[node name="Hint" type="Label" parent="." unique_id=1490828100]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 486.0
+offset_right = 40.0
+offset_bottom = 486.0
+theme_override_colors/font_color = Color(0.49019608, 0.5294118, 0.6117647, 1)
+theme_override_font_sizes/font_size = 18
+text = "点击蓝色圆点 +1 分，右上角可重置"
+
+[node name="McpApiTimer2" type="Timer" parent="." unique_id=497832301]
+wait_time = 1.5
